@@ -1,0 +1,24 @@
+# Python / Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Environment variables (never commit secrets or local env configs)
+.env
+.env.local
+
+# Local demo runtime uploads/state
+instance/uploads/*
+!instance/uploads/.gitkeep
+*.tmp
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
